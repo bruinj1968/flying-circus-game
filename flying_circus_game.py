@@ -36,8 +36,9 @@ while tries < max_tries:
 
     if guess_num == random_number:
         game_won = True
+        tries_used_word = "try" if tries == 1 else "tries"
         print("Bingo, got it!")
-        print(f"You used {tries} tries.")
+        print(f"You used {tries} {tries_used_word}.")
         break
 
     elif guess_num < random_number:
